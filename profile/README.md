@@ -69,6 +69,3 @@ Servizi principali:
 - 📅 [Prenota una call gratuita](https://manalisk.it/prenota-una-chiamata-consulenza-gratuita/ "Prenota una consulenza gratuita AI e cybersecurity")
 - ✉️ [Contattaci](https://manalisk.it/contact/ "Contatta Manalisk")
 
-<p align="center">
-  <em>Copyright © 2025 — <a href="https://manalisk.it" title="Manalisk">Manalisk</a>. Intelligenza Artificiale e Cybersecurity per le aziende.</em>
-</p>
